@@ -1,0 +1,13 @@
+# frontend
+expense-tracker-frontend/node_modules
+expense-tracker-frontend/dist
+
+# backend
+expense-tracker/target
+
+# IDE
+.idea
+.vscode
+
+# logs
+*.log

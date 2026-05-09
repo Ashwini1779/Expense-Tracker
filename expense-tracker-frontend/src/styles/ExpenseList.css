@@ -1,0 +1,183 @@
+.expense-list-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+.expense-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.expense-list-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.expense-list-title-icon {
+  width: 28px; height: 28px;
+  background: var(--blue-dim);
+  color: var(--blue);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.expense-list-count {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 3px 10px;
+}
+
+.expense-list-loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-secondary);
+  padding: 32px 0;
+  justify-content: center;
+}
+
+.expense-list-empty {
+  text-align: center;
+  padding: 48px 0;
+  color: var(--text-muted);
+}
+
+.expense-list-empty-icon {
+  font-size: 36px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  opacity: 0.4;
+}
+
+.expense-list-empty p {
+  font-size: 14px;
+}
+
+.expense-list-scroll {
+  max-height: 420px;
+  overflow-y: auto;
+  border-radius: var(--radius-md);
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.expense-table thead tr {
+  position: sticky;
+  top: 0;
+  background: var(--bg-elevated);
+  z-index: 1;
+}
+
+.expense-table th {
+  padding: 10px 14px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.expense-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border-light);
+  vertical-align: middle;
+}
+
+.expense-row {
+  transition: background 0.15s;
+}
+
+.expense-row:hover {
+  background: var(--bg-hover);
+}
+
+.expense-row:last-child td {
+  border-bottom: none;
+}
+
+.expense-title-cell {
+  font-size: 14px;
+  color: var(--text-primary);
+  font-weight: 400;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.expense-date-cell {
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.expense-amount-cell {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.text-right  { text-align: right !important; }
+.text-center { text-align: center !important; }
+
+/* Badges */
+.expense-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.expense-badge--orange { background: var(--orange-dim); color: var(--orange); }
+.expense-badge--blue   { background: var(--blue-dim);   color: var(--blue); }
+.expense-badge--purple { background: var(--purple-dim); color: var(--purple); }
+.expense-badge--red    { background: var(--red-dim);    color: var(--red); }
+.expense-badge--green  { background: var(--green-dim);  color: var(--green); }
+.expense-badge--teal   { background: var(--teal-dim);   color: var(--teal); }
+.expense-badge--accent { background: var(--accent-dim); color: var(--accent); }
+.expense-badge--muted  { background: var(--bg-elevated); color: var(--text-secondary); }
+
+/* Delete button */
+.expense-delete-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  border-radius: var(--radius-sm);
+  padding: 5px 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.18s, color 0.18s, background 0.18s;
+}
+
+.expense-delete-btn:hover {
+  border-color: var(--red);
+  color: var(--red);
+  background: var(--red-dim);
+}
