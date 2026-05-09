@@ -11,3 +11,5 @@ expense-tracker/target
 
 # logs
 *.log
+
+expense-tracker/src/main/resources/application.properties
